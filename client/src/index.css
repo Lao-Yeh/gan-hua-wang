@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  --background: #111313;
+  --foreground: #f4f0e6;
+  --card: #f4f0e6;
+  --card-foreground: #171918;
+  --primary: #ffd84a;
+  --primary-foreground: #111313;
+  --secondary: #252b29;
+  --secondary-foreground: #f4f0e6;
+  --muted: #9aa39d;
+  --accent: #53d99a;
+  --destructive: #ff735c;
+  --border: #38413e;
+  --ring: #ffd84a;
+  --radius: 1rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 0.5rem);
+  --radius-md: calc(var(--radius) - 0.25rem);
+  --radius-lg: var(--radius);
+}
+
+* { box-sizing: border-box; }
+html { background: var(--background); }
+body { margin: 0; min-width: 320px; background: var(--background); color: var(--foreground); font-family: 'DM Sans', 'Noto Sans TC', sans-serif; }
+button, input { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+::selection { background: #ffd84a; color: #111313; }
+
+.game-shell { min-height: 100svh; background: radial-gradient(circle at 15% 0%, rgba(83,217,154,.11), transparent 32rem), radial-gradient(circle at 95% 80%, rgba(255,115,92,.08), transparent 28rem), #111313; }
+.display-font { font-family: 'DM Sans', 'Noto Sans TC', sans-serif; letter-spacing: -0.06em; }
+.safe-bottom { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+.tap { transition: transform 160ms cubic-bezier(.23,1,.32,1), filter 160ms ease; }
+.tap:active { transform: scale(.97); }
+.dashed-card { border: 1px dashed rgba(244,240,230,.25); }
+
+.brand-header { display: none; }
